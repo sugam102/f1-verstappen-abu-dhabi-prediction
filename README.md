@@ -57,3 +57,9 @@ python src/driver_comparison.py
   first-lap incidents are treated as random noise.
 - Learning project, not betting advice.
 - The model resamples errors from all drivers, so it likely overstates the win chance from P4 at a track where overtaking is hard. A fix would be to use only errors from similar grid slots.
+
+## Post-race result
+Verstappen **won** the 2026 Abu Dhabi GP from P4 (+1.672s over Piastri).
+- Model v1 gave a 41.2% win chance and v2 gave 33.4%, so the result was each model's most likely outcome.
+- This is one race, so it says little about model quality. The leave-one-race-out backtest (3.26 vs 3.52 positions) is the better evidence, and it shows only a small edge over "finish = grid".
+- The pre-race limitation still stands: starting P4 and winning is rare at Yas Marina. This is the first winner not from pole since 2014.

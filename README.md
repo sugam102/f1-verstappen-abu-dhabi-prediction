@@ -24,11 +24,13 @@ _Fill in after running (see `outputs/prediction.txt` and `charts/`)._
 
 | Item | Value |
 |---|---|
-| Expected finish | |
-| Most likely classified finish | |
-| P(podium) / P(win) / P(DNF) | |
-| Backtest MAE: model vs finish = grid | |
-| Actual result (added after the race) | |
+| Expected finish | [copy from "Expected finish:" line] |
+| Most likely classified finish | P1 (33.4%) |
+| P(win) / P(podium) / P(top 5) / P(DNF) | 33.4% / 47.9% / 65.1% / 5.0% |
+| Backtest MAE: model vs finish = grid | 3.26 vs 3.52 positions |
+| Actual result (added after the race) | _to be added after the race_ |
+
+**Revision note:** v1 used the mean driver effect and gave 41.2% win / 56.5% podium. I spotted that one race (P21 to P2) inflated it, so v2 uses the median. v2 is shown above.
 
 ## Run it (Windows PowerShell)
 ```powershell

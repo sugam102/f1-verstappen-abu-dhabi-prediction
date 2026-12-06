@@ -1,0 +1,7 @@
+driver_id,driver_name,team,races,wins,podiums,points,avg_finish,avg_grid,avg_places_gained,dnfs
+max_verstappen,Max Verstappen,red_bull,8,4,7,163.0,1.88,5.63,3.75,0
+russell,George Russell,mercedes,8,1,2,71.0,7.38,5.63,-1.75,1
+antonelli,Andrea Kimi Antonelli,mercedes,8,2,5,130.0,3.0,4.75,1.75,0
+hamilton,Lewis Hamilton,ferrari,8,0,2,77.0,5.38,7.13,1.75,0
+norris,Lando Norris,mclaren,8,1,2,87.0,6.25,4.5,-1.75,1
+hadjar,Isack Hadjar,red_bull,8,0,2,55.0,7.38,7.25,-0.13,0

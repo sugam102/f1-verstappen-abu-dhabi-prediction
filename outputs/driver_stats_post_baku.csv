@@ -1,0 +1,25 @@
+driver_id,driver_name,team,races,wins,podiums,points,avg_finish,avg_grid,avg_places_gained,dnfs
+max_verstappen,Max Verstappen,red_bull,8,4,7,163.0,1.88,5.63,3.75,0
+antonelli,Andrea Kimi Antonelli,mercedes,8,2,5,130.0,3.0,4.75,1.75,0
+norris,Lando Norris,mclaren,8,1,2,87.0,6.25,4.5,-1.75,1
+leclerc,Charles Leclerc,ferrari,8,0,2,83.0,5.13,5.75,0.63,0
+hamilton,Lewis Hamilton,ferrari,8,0,2,77.0,5.38,7.13,1.75,0
+russell,George Russell,mercedes,8,1,2,71.0,7.38,5.63,-1.75,1
+piastri,Oscar Piastri,mclaren,8,0,2,62.0,7.0,8.13,1.13,0
+hadjar,Isack Hadjar,red_bull,8,0,2,55.0,7.38,7.25,-0.13,0
+lawson,Liam Lawson,rb,8,0,0,28.0,9.0,10.13,1.13,0
+gasly,Pierre Gasly,alpine,8,0,0,11.0,13.13,9.63,-3.5,1
+colapinto,Franco Colapinto,alpine,8,0,0,8.0,14.88,14.0,-0.88,3
+arvid_lindblad,Arvid Lindblad,rb,8,0,0,7.0,14.38,12.38,-2.0,3
+sainz,Carlos Sainz,williams,8,0,0,5.0,14.13,14.88,0.75,0
+hulkenberg,Nico Hülkenberg,audi,8,0,0,5.0,11.0,11.88,0.88,0
+bortoleto,Gabriel Bortoleto,audi,8,0,0,5.0,14.25,15.0,0.75,1
+ocon,Esteban Ocon,haas,4,0,0,4.0,12.5,14.25,1.75,0
+alonso,Fernando Alonso,aston_martin,8,0,0,4.0,16.75,15.88,-0.88,4
+bearman,Oliver Bearman,haas,8,0,0,2.0,14.63,12.88,-1.75,2
+ryo_hirakawa,Ryo Hirakawa,haas,1,0,0,1.0,10.0,18.0,8.0,0
+stroll,Lance Stroll,aston_martin,8,0,0,0.0,18.63,19.38,0.75,5
+rafael_camara,Rafael Camara,haas,3,0,0,0.0,17.33,14.67,-2.67,0
+perez,Sergio Pérez,cadillac,8,0,0,0.0,17.75,19.38,1.63,1
+bottas,Valtteri Bottas,cadillac,8,0,0,0.0,19.5,19.13,-0.38,5
+albon,Alexander Albon,williams,8,0,0,0.0,17.63,14.88,-2.75,4

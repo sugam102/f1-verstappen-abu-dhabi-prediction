@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Raw API data and the database are NOT redistributed (see README, "Data and terms")
+data/
+*.db

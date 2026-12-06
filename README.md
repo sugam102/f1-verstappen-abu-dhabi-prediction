@@ -24,7 +24,7 @@ _Fill in after running (see `outputs/prediction.txt` and `charts/`)._
 
 | Item | Value |
 |---|---|
-| Expected finish | [copy from "Expected finish:" line] |
+| Expected finish | 3.4 |
 | Most likely classified finish | P1 (33.4%) |
 | P(win) / P(podium) / P(top 5) / P(DNF) | 33.4% / 47.9% / 65.1% / 5.0% |
 | Backtest MAE: model vs finish = grid | 3.26 vs 3.52 positions |

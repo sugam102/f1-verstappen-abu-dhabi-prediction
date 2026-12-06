@@ -56,3 +56,4 @@ python src/driver_comparison.py
 - Practice and qualifying lap times are not modelled; safety cars, weather, strategy and
   first-lap incidents are treated as random noise.
 - Learning project, not betting advice.
+- The model resamples errors from all drivers, so it likely overstates the win chance from P4 at a track where overtaking is hard. A fix would be to use only errors from similar grid slots.

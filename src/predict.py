@@ -53,7 +53,7 @@ def main():
     mine_fin = mine[mine["is_dnf"] == 0]
     errs = mine_fin["finish_pos"].to_numpy(float) - (beta[0] + beta[1] * mine_fin["grid"].to_numpy(float))
     n_r = len(errs)
-    effect = float(errs.mean() * n_r / (n_r + SHRINK_K)) if n_r else 0.0
+    effect = float(np.median(errs) * n_r / (n_r + SHRINK_K)) if n_r else 0.0
 
     pred = float(beta[0] + beta[1] * args.grid) + effect - args.pace_shift
     near = df[(df["grid"] - args.grid).abs() <= 2]
